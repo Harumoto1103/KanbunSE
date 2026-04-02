@@ -1,6 +1,10 @@
 # KanbunSE
 
-A Classical Chinese S-Expression Programming Language. KanbunSE bridges the gap between classical Chinese literature and modern computational thinking. 
+A Classical Chinese S-Expression Programming Language. KanbunSE bridges the gap between classical Chinese literature and modern computational thinking.
+
+[![Online Playground](https://img.shields.io/badge/Playground-Try%20Online-8b1e0b?style=for-the-badge)](https://harumoto1103.github.io/kanbunse/)
+[![Documentation](https://img.shields.io/badge/Documentation-PDF%20Guide-722f37?style=for-the-badge)](https://harumoto1103.github.io/assets/pdf/KanbunSE%20Guide.pdf)
+[![VS Code Extension](https://img.shields.io/badge/VS%20Code-Extension-007ACC?style=for-the-badge&logo=visual-studio-code)](https://github.com/Harumoto1103/KanbunSE-VSCode)
 
 ## Features
 * **Cultural Authenticity**: Syntax closely follows Classical Chinese grammar patterns and linguistic structures.
@@ -12,8 +16,6 @@ A Classical Chinese S-Expression Programming Language. KanbunSE bridges the gap 
 ## Architecture
 The KanbunSE interpreter employs a multi-stage architecture designed for extensibility and maintainability.
 
-
-
 ## System Requirements
 * **OS**: macOS 10.14+ / Windows 10+ / Ubuntu 18.04+.
 * **Racket**: 8.0 (8.11+ recommended).
@@ -21,6 +23,10 @@ The KanbunSE interpreter employs a multi-stage architecture designed for extensi
 
 ## Quick Start
 
+### 1. Online
+Try KanbunSE directly in your browser: [https://harumoto1103.github.io/kanbunse/](https://harumoto1103.github.io/kanbunse/)
+
+### 2. Local
 1. Clone the repository:
    ```bash
    git clone <repository-url>
@@ -31,6 +37,9 @@ The KanbunSE interpreter employs a multi-stage architecture designed for extensi
    ```bash
    racket main.rkt example.kse
    ```
+
+### 3. VS Code
+Enhance your development experience with the [KanbunSE VS Code Extension](https://github.com/Harumoto1103/KanbunSE-VSCode).
 
 ## Project Structure
 
